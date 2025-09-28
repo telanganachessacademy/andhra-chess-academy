@@ -2,7 +2,7 @@ import { Navigation } from "@/components/navigation"
 import { HeroSection } from "@/components/hero-section"
 import { FeaturedCourses } from "@/components/featured-courses"
 import { Testimonials } from "@/components/testimonials"
-import { ChessMoveOfTheDay } from "@/components/ChessMoveOfTheDay"
+import { ChessMoveOfTheDay } from "@/components/chessMoveOfTheDay"
 import { Footer } from "@/components/footer"
 
 export default function HomePage() {
