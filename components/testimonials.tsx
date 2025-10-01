@@ -119,7 +119,7 @@ export function Testimonials() {
 
       <div className="relative max-w-7xl mx-auto z-10">
         <div className="text-center mb-16">
-          <h2 className="text-5xl font-extrabold uppercase text-yellow-400 mb-4 tracking-widest">
+          <h2 className="text-3xl font-extrabold uppercase text-yellow-400 mb-4 tracking-widest">
             What Our Students Say
           </h2>
           <p className="text-xl text-white/70 max-w-2xl mx-auto font-semibold">

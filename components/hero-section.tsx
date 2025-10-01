@@ -55,7 +55,7 @@ export function HeroSection() {
         {/* Left: Text */}
         <div className="flex-1 max-w-[650px] py-0 sm:py-8 text-center lg:text-left z-10">
           <h1
-            className="font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight mb-5 drop-shadow-lg"
+            className="font-bold text-3xl sm:text-4xl md:text-5xl lg:text-4xl leading-tight mb-5 drop-shadow-lg"
             style={{ textShadow: "0 4px 10px rgba(0,0,0,0.4)" }}
           >
             Join Andhra Chess Academy
@@ -74,19 +74,19 @@ export function HeroSection() {
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg shadow-lg border-0 transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="/courses" tabIndex={0}>Button1</a>
+              <a href="https://us05web.zoom.us/j/9864646481?pwd=VMOMd9YgVPufDJVxMa5mE01HudfUKJ.1s" tabIndex={0}>ZOOM</a>
             </Button>
             <Button
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full border-0 font-bold text-base sm:text-lg shadow-lg transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="/demo-demo" tabIndex={0}>Button2</a>
+              <a href="https://meet.google.com/env-aatc-ivt" tabIndex={0}>G-Meet</a>
             </Button>
             <Button
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg shadow-lg border-0 transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="/courses" tabIndex={0}>Button3</a>
+              <a href="https://coaching.telanganachessacademy.com/app" tabIndex={0}>Online Coaching </a>
             </Button>
           </div>
         </div>

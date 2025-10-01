@@ -103,11 +103,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="text-white font-semibold mb-1">Address</h3>
                   <p className="text-white/70">
-                    123 Chess Avenue
-                    <br />
-                    Strategy City, SC 12345
-                    <br />
-                    United States
+                    H No 6, 1-360/2, near Bada Ganesh,<br/> Indira Nagar, Khairtabad,<br/> Hyderabad, Telangana 500004
                   </p>
                 </div>
               </div>
@@ -128,7 +124,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold mb-1">Email</h3>
-                  <p className="text-white/70">info@demomail.com</p>
+                  <p className="text-white/70">rajkumarchessmaster@gmail.com</p>
                 </div>
               </div>
 
@@ -238,25 +234,27 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Map Section */}
-      <section className="py-16 px-4 sm:px-6 lg:px-8 bg-black/20">
-        <div className="max-w-7xl mx-auto text-center">
-          <h2 className="text-3xl font-bold text-white mb-4">Find Us</h2>
-          <p className="text-white/80 mb-8">
-            Visit our academy for in-person lessons and events
-          </p>
-          <div className="aspect-video bg-white/10 rounded-lg flex items-center justify-center">
-            <div className="text-center">
-              <MapPin className="h-16 w-16 text-yellow-400 mx-auto mb-4" />
-              <p className="text-white/80 mb-2">
-                123 Chess Avenue, Strategy City, SC 12345
-                <br />
-                (Google Maps integration would go here)
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+{/* Map Section */}
+<section className="py-16 px-4 sm:px-6 lg:px-8 bg-black/20">
+  <div className="max-w-7xl mx-auto text-center">
+    <h2 className="text-3xl font-bold text-white mb-4">Find Us</h2>
+    <p className="text-white/80 mb-8">
+      Visit our academy for in-person lessons and events
+    </p>
+    <div className="aspect-video bg-white/10 rounded-lg overflow-hidden">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.598245413278!2d78.4601046150832!3d17.41460998806697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb974c00000001%3A0x1234567890abcdef!2sIndira%20Nagar%2C%20Khairtabad%2C%20Hyderabad%2C%20Telangana%20500004%2C%20India!5e0!3m2!1sen!2sus!4v1698765432100!5m2!1sen!2sus"
+        width="100%"
+        height="450"
+        style={{ border: 0 }}
+        allowFullScreen
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+        title="Map of H No 6, 1-360/2, near Bada Ganesh, Indira Nagar, Khairtabad, Hyderabad, Telangana 500004"
+      ></iframe>
+    </div>
+  </div>
+</section>
 
       <Footer />
     </main>

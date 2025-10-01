@@ -81,7 +81,7 @@ export function Navigation() {
         <div className="mt-2 lg:mt-0 text-xs md:text-sm text-white flex flex-col lg:flex-row lg:space-x-2 text-center lg:text-right">
           <span>WhatsApp/Call: +91 78935 17552</span>
           <span className="lg:block hidden">|</span>
-          <span>Email: demomail@gmail.com</span>
+          <span>Email: rajkumarchessmaster@gmail.com</span>
         </div>
       </div>
 

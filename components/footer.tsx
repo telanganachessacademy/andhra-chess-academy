@@ -54,7 +54,7 @@ export function Footer() {
           <address className="not-italic space-y-2 text-white/70">
             <div>H No 6, 1-360/2, near Bada Ganesh, Indira Nagar, Khairtabad, Hyderabad, Telangana 500004</div>
             <div>Phone: +91-7893517552</div>
-            <div>Email: info@demomail.com</div>
+            <div>Email: rajkumarchessmaster@gmail.com</div>
           </address>
         </div>
       </div>

@@ -68,7 +68,7 @@ export function ChessMoveOfTheDay() {
       <div className="pointer-events-none absolute w-72 h-72 rounded-full bg-orange-400 opacity-15 blur-[80px] bottom-0 right-0 translate-x-1/2 translate-y-1/2" />
 
       <div className="relative max-w-4xl mx-auto rounded-3xl shadow-2xl backdrop-blur-md bg-black bg-opacity-60 z-10 p-10">
-        <h3 className="text-4xl font-extrabold mb-10 text-yellow-400 uppercase tracking-wide text-center">
+        <h3 className="text-2xl font-extrabold mb-10 text-yellow-400 uppercase tracking-wide text-center">
           Frequently Asked Questions
         </h3>
         <div className="space-y-6">
