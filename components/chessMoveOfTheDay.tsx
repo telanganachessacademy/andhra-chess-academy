@@ -7,7 +7,7 @@ export function ChessMoveOfTheDay() {
   const faqs = [
     {
       question: "What skill level is required to join the academy?",
-      answer: "Our programs are designed for all skill levels, from complete beginners to advanced player.",
+      answer: "Our programs are designed for all skill levels, from complete beginners to advanced players.",
     },
     {
       question: "Do you offer private coaching sessions?",
