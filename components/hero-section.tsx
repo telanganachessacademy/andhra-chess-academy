@@ -74,19 +74,19 @@ export function HeroSection() {
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg shadow-lg border-0 transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="https://us05web.zoom.us/j/9864646481?pwd=VMOMd9YgVPufDJVxMa5mE01HudfUKJ.1s" tabIndex={0}>ZOOM</a>
+              <a href="https://us05web.zoom.us/j/9864646481?pwd=VMOMd9YgVPufDJVxMa5mE01HudfUKJ.1s" target="_blank" tabIndex={0}>ZOOM</a>
             </Button>
             <Button
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full border-0 font-bold text-base sm:text-lg shadow-lg transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="https://meet.google.com/env-aatc-ivt" tabIndex={0}>G-Meet</a>
+              <a href="https://meet.google.com/env-aatc-ivt" target="_blank" tabIndex={0}>G-Meet</a>
             </Button>
             <Button
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg shadow-lg border-0 transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="https://coaching.telanganachessacademy.com/app" tabIndex={0}>Online Coaching </a>
+              <a href="https://coaching.telanganachessacademy.com/app" target="_blank" tabIndex={0}>Online Coaching </a>
             </Button>
           </div>
         </div>
