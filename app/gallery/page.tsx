@@ -7,7 +7,7 @@ export default function GalleryPage() {
   const galleryItems = [
     {
       id: 1,
-      image: "/gallery-1.jpg",
+      image: "https://www.istockphoto.com/photos/chess",
       title: "Regular Tournament Participation",
       category: "Tournament",
       description: "Our junior students competing at the various level",
