@@ -86,7 +86,7 @@ export function HeroSection() {
               className="bg-gradient-to-r from-yellow-400 to-yellow-300 hover:from-yellow-400 hover:to-yellow-200 text-gray-900 px-7 sm:px-9 py-3 sm:py-4 rounded-full font-bold text-base sm:text-lg shadow-lg border-0 transition-all duration-300 transform hover:-translate-y-1"
               asChild
             >
-              <a href="https://coaching.telanganachessacademy.com/app" target="_blank" tabIndex={0}>Online Coaching </a>
+              <a href="https://svc-ui-7.netlify.app/login" target="_blank" tabIndex={0}>ONLINE COACHING </a>
             </Button>
           </div>
         </div>
