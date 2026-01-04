@@ -89,6 +89,13 @@ export default function GalleryPage() {
       category: "Seminar",
       description: "Exploring chess benefits for academic development",
     },
+      {
+      id: 13,
+      image: "/placeholder.svg?key=gallery12",
+      title: "Chess and Education Seminar",
+      category: "Seminar",
+      description: "Exploring chess benefits for academic development",
+    },
   ];
 
   const categories = ["All", "Tournament", "Class", "Event", "Community", "Achievement", "Camp", "Match", "Seminar"];
