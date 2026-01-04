@@ -30,7 +30,7 @@ export function Navigation() {
     },
     { name: "Courses", href: "/courses" },
     // { name: "Our Coaches", href: "/coaches" },
-    { name: "Online Coaching", href: "https://coaching.telanganachessacademy.com/" },
+    { name: "ONLINE COACHING", href: "https://svc-ui-7.netlify.app/login" },
     { name: "Events", href: "/events" },
     { name: "Gallery", href: "/gallery" },
     // { name: "Blogs", href: "/blogs" },
