@@ -58,7 +58,7 @@ export function HeroSection() {
             className="font-bold text-3xl sm:text-4xl md:text-5xl lg:text-4xl leading-tight mb-5 drop-shadow-lg"
             style={{ textShadow: "0 4px 10px rgba(0,0,0,0.4)" }}
           >
-            Join Andhra Chess Academy
+            Join in Andhra Chess Academy
           </h1>
           <p className="mb-8 sm:mb-10 text-gray-300 text-sm sm:text-base md:text-lg leading-relaxed tracking-wide">
             Whether online or over the board, become a master.
